@@ -7,10 +7,6 @@ Passionate about Data Science, Artificial Intelligence, and Machine Learning, wi
 <img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/f5d2d866-d25c-4873-8d82-425d2c62fc2e" width="500">
 <br><br>
 
-<img align="right" src="./Assets/3.gif" width="320" alt="Decorative animation" />
-
-### A little more about me...<img src="Assets/1.gif" width="60" />
-
 ```javascript
 const saranshi = {
   pronouns: "she" | "her",
@@ -20,10 +16,9 @@ const saranshi = {
   tools: [Jupyter Notebook, VS Code, Git, GitHub],
   currentlyLearning: ["Data Analytics", "Machine Learning"],
   goal: "Exploring technology and building practical projects"
+  I love connecting with different people, so if you want to say, I'd be happy to meet you!
 }
 ```
-
-<img src="./Assets/5.gif" width="60"> <em><b>I love connecting with different people,</b> so if you want to say <b>hi</b>, I'd be happy to meet you!</em>
 
 ![Coursera](https://img.shields.io/badge/Coursera-%230056D2.svg?style=for-the-badge&logo=Coursera&logoColor=white)
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
