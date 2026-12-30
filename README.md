@@ -4,7 +4,7 @@ I am a second-year B.Tech Computer Science Engineering student specializing in D
 
 Passionate about Data Science, Artificial Intelligence, and Machine Learning, with an interest in exploring technology and developing practical solutions through projects.
 
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/9d0fd0c4-5c7f-4122-b884-64a1e1685d2d" width="500">
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/f5d2d866-d25c-4873-8d82-425d2c62fc2e" width="500">
 <br><br>
 
 <img align="right" src="./Assets/3.gif" width="320" alt="Decorative animation" />
