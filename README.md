@@ -1,6 +1,5 @@
-
 <table> <tr> <td width="65%" valign="middle">
-
+    
 Hey, I'm Saranshi! 👋
 
 A second-year B.Tech Computer Science Engineering student, specializing in Data Science at UPES, Dehradun.
@@ -31,12 +30,6 @@ I enjoy learning, experimenting and turning new ideas into something useful.
 ---
 
 ### MY TECH UNIVERSE
-
-<div align="center">
-
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/231375ce-58a3-4c3b-85c8-44ea51d1318f" width="75%"/>
-
-</div>
 
 ![Python](https://img.shields.io/badge/Python-102A43?style=for-the-badge&logo=python&logoColor=FFE873)
 ![C](https://img.shields.io/badge/C-102A43?style=for-the-badge&logo=c&logoColor=61DAFB)
@@ -79,11 +72,11 @@ class Saranshi:
 
  THE CONTRIBUTION TRAIL
 
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Saranshichitra/Saranshichitra/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-
-</div>
+<img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="100">
+<img src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif" width="100">
+<p align="center">
+  <img src="./blinking_github.gif" width="100%">
+</p>
 
 ---
 
