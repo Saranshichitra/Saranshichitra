@@ -72,14 +72,6 @@ class Saranshi:
 
  THE CONTRIBUTION TRAIL
 
-<img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="100">
-<img src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif" width="100">
-<p align="center">
-  <img src="./blinking_github.gif" width="100%">
-</p>
-
----
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:071B2B,50:123D52,100:542E91&section=footer&text=THANKS%20FOR%20EXPLORING!&fontColor=48E0E4&fontSize=23&animation=fadeIn"/>
