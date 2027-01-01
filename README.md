@@ -1,33 +1,98 @@
-## Hi, I'm Saranshi Chitra 👋
 
-I am a second-year B.Tech Computer Science Engineering student specializing in Data Science at UPES, Dehradun.
+<table> <tr> <td width="65%" valign="middle">
 
-Passionate about Data Science, Artificial Intelligence, and Machine Learning, with an interest in exploring technology and developing practical solutions through projects.
+Hey, I'm Saranshi! 👋
 
-<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/231375ce-58a3-4c3b-85c8-44ea51d1318f" width="500"> <img src="https://user-images.githubusercontent.com/74038190/213911110-aedbef38-a29f-4b6b-a65c-11608b4f75a5.gif" width="500">
-<br><br>
+A second-year B.Tech Computer Science Engineering student, specializing in Data Science at UPES, Dehradun.
 
-```javascript
-const saranshi = {
-  pronouns: "she" | "her",
-  education: "B.Tech CSE (Data Science) @ UPES",
-  code: [Python, C, HTML, CSS],
-  interests: [Data Science, AI, Machine Learning],
-  tools: [Jupyter Notebook, VS Code, Git, GitHub],
-  currentlyLearning: ["Data Analytics", "Machine Learning"],
-  goal: "Exploring technology and building practical projects"
-  I love connecting with different people, so if you want to say, I'd be happy to meet you!
-}
+I'm fascinated by how technology transforms data into meaningful insights.
+
+My interests revolve around:
+
+📊 Exploring Data Science
+
+🤖 Artificial Intelligence
+
+🧠 Machine Learning
+
+💡 Creating practical projects
+
+I enjoy learning, experimenting and turning new ideas into something useful.
+
+</td>
+<td width="35%" align="center" valign="middle">
+
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/231375ce-58a3-4c3b-85c8-44ea51d1318f" width="500">
+
+</td>
+</tr>
+</table>
+
+---
+
+### MY TECH UNIVERSE
+
+<div align="center">
+
+<img src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/231375ce-58a3-4c3b-85c8-44ea51d1318f" width="75%"/>
+
+</div>
+
+![Python](https://img.shields.io/badge/Python-102A43?style=for-the-badge&logo=python&logoColor=FFE873)
+![C](https://img.shields.io/badge/C-102A43?style=for-the-badge&logo=c&logoColor=61DAFB)
+![HTML](https://img.shields.io/badge/HTML5-102A43?style=for-the-badge&logo=html5&logoColor=FF7043)
+![CSS](https://img.shields.io/badge/CSS3-102A43?style=for-the-badge&logo=css3&logoColor=38BDF8)
+![Jupyter](https://img.shields.io/badge/Jupyter-102A43?style=for-the-badge&logo=jupyter&logoColor=F37726)
+![VS Code](https://img.shields.io/badge/VS%20Code-102A43?style=for-the-badge&logo=visualstudiocode&logoColor=38BDF8)
+![Git](https://img.shields.io/badge/Git-102A43?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-102A43?style=for-the-badge&logo=github&logoColor=FFFFFF)
+![Coursera](https://img.shields.io/badge/Coursera-102A43?style=for-the-badge&logo=coursera&logoColor=00A6D6)
+
+---
+
+```python
+class Saranshi:
+
+    def __init__(self):
+        self.name = "Saranshi Chitra"
+        self.education = "B.Tech CSE - Data Science"
+        self.university = "UPES, Dehradun"
+
+        self.interests = [
+            "Data Science",
+            "Artificial Intelligence",
+            "Machine Learning"
+        ]
+
+        self.current_focus = [
+            "Data Analytics",
+            "Machine Learning"
+        ]
+
+        self.mindset = "Learn, Experiment, Improve"
+
+    def future_goal(self):
+        return "Turn knowledge into meaningful solutions"
 ```
 
+---
 
+ THE CONTRIBUTION TRAIL
 
-![Coursera](https://img.shields.io/badge/Coursera-%230056D2.svg?style=for-the-badge&logo=Coursera&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![CSS](https://img.shields.io/badge/css-%23663399.svg?style=for-the-badge&logo=css&logoColor=white)
-![HTML](https://img.shields.io/badge/html-%23E34F26.svg?style=for-the-badge&logo=html&logoColor=white)
-![Python](https://img.shields.io/badge/python-%233670A0.svg?style=for-the-badge&logo=python&logoColor=ffdd54)
+<div align="center">
 
-<p align="center">
-  <img src="./blinking_github.gif" width="100%">
-</p>
+<img src="https://raw.githubusercontent.com/Saranshichitra/Saranshichitra/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+
+</div>
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=110&color=0:071B2B,50:123D52,100:542E91&section=footer&text=THANKS%20FOR%20EXPLORING!&fontColor=48E0E4&fontSize=23&animation=fadeIn"/>
+
+### Somewhere between curiosity and creativity, ideas become reality. ✨
+
+**Let's learn, build and grow together.**
+
+</div>
